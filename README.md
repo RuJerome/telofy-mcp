@@ -46,7 +46,7 @@ Pro Schlüssel sind bis zu 60 Anfragen pro Minute möglich. Ungültige oder wide
 
 ## Über Telofy
 
-Telofy ist der digitale Empfang für Praxen, Handwerk, Gastronomie, Kanzleien und viele weitere Betriebe: Anrufe annehmen, Termine buchen und umbuchen, Bestellungen direkt auf den Küchendrucker, Weiterleitung nach eigenen Regeln, Anbindung an über 8.000 Programme über Zapier, Make und n8n. DSGVO-konform, ab 79 € im Monat, monatlich kündbar.
+Telofy ist der digitale Empfang für Praxen, Handwerk, Gastronomie, Kanzleien und viele weitere Betriebe: Anrufe annehmen, Termine buchen und umbuchen, Bestellungen direkt auf den Küchendrucker, Weiterleitung nach eigenen Regeln, Anbindung an über 8.000 Programme über Zapier, Make und n8n. DSGVO-konform, ab 39 € im Monat.
 
 Mehr auf **[telofy.de](https://telofy.de)** · [Was ist ein KI-Telefonassistent?](https://telofy.de/wissen/was-ist-ein-ki-telefonassistent) · [Preise](https://telofy.de/preise)
 
